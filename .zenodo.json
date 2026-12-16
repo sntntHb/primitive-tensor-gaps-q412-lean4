@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21168: Affirmative Resolution of Question 4.12 (Gaps in $R_j(m, n)$)",
+  "description": "- Target Paper: Pingzhi Yuan, Zilong He, and Lihua You, \"New result and some open problems on the primitive degree of nonnegative tensors\", arXiv:1408.3457 (2014). - Target Open Problem: Question 4.12 (Section 4): > Does there exist gaps in $R_j(m, n)$? - Disjointness: Strictly disjoint from PR #2284 (which settled Conjecture 4.5, Question 4.2, and Questions 4.11/4.12 only for $n \\in \\{2, 3\\}$) and PR #4898 (which settled Question 4.1).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1408.3457",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
